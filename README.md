@@ -4,13 +4,13 @@
 
 ### 🟦 Ingénieur en Génie des systèmes électroniques et communication
 
-**Robotique · Systèmes embarqués · Systèmes communicants**
+**Robotique / Systèmes embarqués / Systèmes communicants**
 
 
 [Portfolio](https://heni-mezni.github.io/portfolio-heni-mezni/) · [LinkedIn](https://www.linkedin.com/in/heni-mezni-/) · [GitHub](https://github.com/heni-mezni) · [E-mail](mailto:henimezni01@gmail.com)
 
 </div>
-## 🔵 Profil
+   🔵 Profil
 
 Ingénieur en Génie des Systèmes Électroniques et Communication, je m’intéresse particulièrement à la robotique et aux systèmes embarqués. Je souhaite renforcer mes compétences techniques et approfondir mon expertise dans ces domaines. Curieux et toujours désireux d’apprendre, j’aspire à m’y spécialiser tout en développant un profil polyvalent, ouvert aux nombreuses disciplines qui leur sont liées.
 
