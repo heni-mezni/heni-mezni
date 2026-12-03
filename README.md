@@ -65,10 +65,13 @@ IEEE Region 8 Robot Championship, Malte / Novembre 2024
 
 ENET’Com, Sfax - En cours
 - **Ingénieur en Génie des Systèmes Électroniques et Communication - Systèmes communicants**
+
 ENET’Com, Sfax - 2023–2026
 - **Cycle préparatoire (Physique-Chimie) - Réussite au concours national d’entrée aux écoles d’ingénieurs**
+
 Faculté des Sciences de Sfax (FSS) - 2021–2023  
 - **Baccalauréat Mathématiques, mention Bien**
+
 Lycée Pilote, Sfax - 2021
 
 ## 🟡 Compétences
