@@ -62,6 +62,7 @@ IEEE Region 8 Robot Championship, Malte / Novembre 2024
 ## 🟢 Formation académique
 
 - **Master Professionnel Co-Construit M2 en Technologies de l’Information et de la Communication - spécialité Ingénierie Automobile et Aéronautique**
+
 ENET’Com, Sfax - En cours
 - **Ingénieur en Génie des Systèmes Électroniques et Communication - Systèmes communicants**
 ENET’Com, Sfax - 2023–2026
