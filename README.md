@@ -18,7 +18,7 @@ Ingénieur en Génie des Systèmes Électroniques et Communication, je m’inté
 ## 🟣 Expériences
 
 ### 🔹 Stage de Projet de Fin d’Études (PFE) : Optimisation du SLAM 3D avec Point-LIO et LiDAR 4D Unitree L2 
-        Novel-Ti, Sfax / Février–juin 2026
+Novel-Ti, Sfax / Février–juin 2026
 
 - Conception d’un système de cartographie 3D intérieure pour un robot agricole dans des poulaillers.
 - Étude comparative de méthodes de SLAM 3D et sélection de Point-LIO.
