@@ -27,7 +27,7 @@ Novel-Ti, Sfax / Février–juin 2026
 - [Dépôt du projet](https://github.com/heni-mezni/SLAM-Based-3D-indoor-mapping-system-using-Point-LIO-and-Unitree-4D-LiDAR-L2) · [Projet Point-LIO ROS 2](https://github.com/dfloreaa/point_lio_ros2)
 
 ### 🔹 Stage : Création d’un système intelligent de commande gestuelle d’un bras robotique 
-        Centre de Recherche en Numérique de Sfax / Juin 2025
+Centre de Recherche en Numérique de Sfax / Juin 2025
 
 - Capture et extraction des coordonnées 3D du bras et de la main avec Kinect v1 et MediaPipe.
 - Intégration d’un modèle MLP pour associer les gestes humains aux commandes articulaires sous ROS 2.
@@ -35,7 +35,7 @@ Novel-Ti, Sfax / Février–juin 2026
 - [Dépôt du projet](https://github.com/heni-mezni/Intelligent-control-of-AL5D-robotic-arm-with-ROS-2)
 
 ### 🔹 Stage : Développement d’un microservice d’acquisition et de détection de codes QR 
-        TELNET INCORPORATED, Sfax / Juillet 2024
+TELNET INCORPORATED, Sfax / Juillet 2024
 
 - Développement d’un microservice de détection et de décodage de codes QR avec OpenCV et pyzbar sur Raspberry Pi 4.
 - Configuration YAML et administration à distance via SSH.
@@ -43,18 +43,18 @@ Novel-Ti, Sfax / Février–juin 2026
 ## 🟠 Projets et compétitions
 
 ### 🔹 Projet Flotte Intelligente : Livraison coopérative multi-robots 
-        Congrès IEEE TSYP 13 / Décembre 2025
+Congrès IEEE TSYP 13 / Décembre 2025
 
 - Implémentation de DCCBBA pour l’allocation décentralisée des missions sous ROS 2 (services et actions).
 
 ### 🔹 Projet de fin d’année (PFA) : Robot mobile autonome suiveur de ligne avec Q-Learning 
-        ENET’Com, Sfax / Janvier–avril 2025
+ENET’Com, Sfax / Janvier–avril 2025
 
 - Développement de nœuds ROS 2 en Python pour la communication et la prise de décision.
 - Intégration de Jetson Nano, ESP32, L298N, moteurs DC et caméra pour le contrôle et le suivi visuel.
 
 ### 🔹 Compétition internationale de robotique 
-        IEEE Region 8 Robot Championship, Malte / Novembre 2024
+IEEE Region 8 Robot Championship, Malte / Novembre 2024
 
 - Conception d’un robot téléguidé pour l’exécution de missions.
 - Deuxième place dans la catégorie STEM Award.
@@ -62,14 +62,13 @@ Novel-Ti, Sfax / Février–juin 2026
 ## 🟢 Formation académique
 
 - **Master Professionnel Co-Construit M2 en Technologies de l’Information et de la Communication - spécialité Ingénierie Automobile et Aéronautique** 
-**ENET’Com, Sfax - En cours**
+ENET’Com, Sfax - En cours
 - **Ingénieur en Génie des Systèmes Électroniques et Communication - Systèmes communicants**
-**ENET’Com, Sfax - 2023–2026**
-- **Cycle préparatoire (Physique-Chimie)**
-**Faculté des Sciences de Sfax (FSS) - 2021–2023**  
-  Réussite au concours national d’entrée aux écoles d’ingénieurs.
+ENET’Com, Sfax - 2023–2026
+- **Cycle préparatoire (Physique-Chimie) - Réussite au concours national d’entrée aux écoles d’ingénieurs**
+Faculté des Sciences de Sfax (FSS) - 2021–2023  
 - **Baccalauréat Mathématiques, mention Bien**
-**Lycée Pilote, Sfax - 2021**
+Lycée Pilote, Sfax - 2021
 
 ## 🟡 Compétences
 
