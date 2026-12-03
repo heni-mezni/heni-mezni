@@ -1,99 +1,97 @@
 <div align="center">
 
-# Heni Mezni
+# 🔷 Heni Mezni
 
-### Engineer in Electronic Systems and Communication Engineering
+### 🟦 Ingénieur en Génie des systèmes électroniques et communication
 
-**Robotics · Embedded Systems · Connected Systems**
+**Robotique · Systèmes embarqués · Systèmes communicants**
 
-**Focus:** robotics and embedded systems · **Areas:** perception, control, connected devices, real-world mapping, autonomous navigation
 
-[Portfolio](https://heni-mezni.github.io/portfolio-heni-mezni/) · [LinkedIn](https://www.linkedin.com/in/heni-mezni-/) · [GitHub](https://github.com/heni-mezni) · [Email](mailto:henimezni01@gmail.com)
+[Portfolio](https://heni-mezni.github.io/portfolio-heni-mezni/) · [LinkedIn](https://www.linkedin.com/in/heni-mezni-/) · [GitHub](https://github.com/heni-mezni) · [E-mail](mailto:henimezni01@gmail.com)
 
 </div>
+## 🔵 Profil
 
----
+Ingénieur en Génie des Systèmes Électroniques et Communication, je m’intéresse particulièrement à la robotique et aux systèmes embarqués. Je souhaite renforcer mes compétences techniques et approfondir mon expertise dans ces domaines. Curieux et toujours désireux d’apprendre, j’aspire à m’y spécialiser tout en développant un profil polyvalent, ouvert aux nombreuses disciplines qui leur sont liées.
 
-## Profile
+## 🟣 Expériences
 
-Engineer in Electronic Systems and Communication Engineering, with a particular interest in robotics and embedded systems.
+### 🔹 Stage de Projet de Fin d’Études (PFE) : Optimisation du SLAM 3D avec Point-LIO et LiDAR 4D Unitree L2 · Novel-Ti, Sfax · Février–juin 2026
 
-## Selected projects and experience
+- Conception d’un système de cartographie 3D intérieure pour un robot agricole dans des poulaillers.
+- Étude comparative de méthodes de SLAM 3D et sélection de Point-LIO.
+- Intégration du LiDAR 4D Unitree L2 et de Point-LIO sous ROS 2 sur NVIDIA Jetson Xavier NX.
+- Optimisation des paramètres de Point-LIO pour les conditions réelles d’utilisation.
+- [Dépôt du projet](https://github.com/heni-mezni/SLAM-Based-3D-indoor-mapping-system-using-Point-LIO-and-Unitree-4D-LiDAR-L2) · [Projet Point-LIO ROS 2](https://github.com/dfloreaa/point_lio_ros2)
 
-### 3D SLAM Optimization with Point-LIO and Unitree 4D LiDAR L2 · Novel-Ti · Feb–Jun 2026
+### 🔹 Stage : Création d’un système intelligent de commande gestuelle d’un bras robotique · Centre de Recherche en Numérique de Sfax · Juin 2025
 
-- Indoor 3D mapping system design for an agricultural robot in poultry-house environments
-- Comparative evaluation of 3D SLAM methods and Point-LIO selection
-- Unitree 4D LiDAR L2 and Point-LIO integration with ROS 2 on NVIDIA Jetson Xavier NX
-- Point-LIO parameter optimization for real-world operating conditions
-- [Project repository](https://github.com/heni-mezni/SLAM-Based-3D-indoor-mapping-system-using-Point-LIO-and-Unitree-4D-LiDAR-L2) · [Point-LIO ROS 2 project](https://github.com/dfloreaa/point_lio_ros2)
+- Capture et extraction des coordonnées 3D du bras et de la main avec Kinect v1 et MediaPipe.
+- Intégration d’un modèle MLP pour associer les gestes humains aux commandes articulaires sous ROS 2.
+- Configuration du modèle URDF/Xacro et validation par simulation sous Gazebo Ignition 6 et RViz2.
+- [Dépôt du projet](https://github.com/heni-mezni/Intelligent-control-of-AL5D-robotic-arm-with-ROS-2)
 
-### SmartFleet Challenge: Cooperative Multi-Robot Delivery · IEEE TSYP 13 · Dec 2025
+### 🔹 Stage : Développement d’un microservice d’acquisition et de détection de codes QR · TELNET INCORPORATED, Sfax · Juillet 2024
 
-- Decentralized, distributed multi-robot system design with ROS 2 services and actions
-- DCCBBA-based task allocation
-- Firebase integration for task injection
+- Développement d’un microservice de détection et de décodage de codes QR avec OpenCV et pyzbar sur Raspberry Pi 4.
+- Configuration YAML et administration à distance via SSH.
 
-### Gesture-Based Robotic Arm Control · Digital Research Center of Sfax · Jul 2025
+## 🟠 Projets et compétitions
 
-- 3D arm and hand coordinate capture with Kinect v1 and MediaPipe
-- MLP-based mapping of human gestures to joint commands in ROS 2 Humble
-- URDF/Xacro model configuration and Gazebo Ignition 6 simulation validation
-- RViz2 testing
-- [Project repository](https://github.com/heni-mezni/Intelligent-control-of-AL5D-robotic-arm-with-ROS-2)
+### 🔹 Projet Flotte Intelligente : Livraison coopérative multi-robots · Congrès IEEE TSYP 13 · Décembre 2025
 
-### Autonomous Mobile Robot with Q-learning · ENET’Com · Jan–Apr 2025
+- Implémentation de DCCBBA pour l’allocation décentralisée des missions sous ROS 2 (services et actions).
 
-- Autonomous mobile robot design and assembly for Q-learning-based path following
-- ROS 2 package and Python nodes for communication and real-time decision-making
-- Jetson Nano, ESP32, L298N motor driver, DC motors, and Hikvision camera integration for robot control and visual tracking
+### 🔹 Projet de fin d’année (PFA) : Robot mobile autonome suiveur de ligne avec Q-Learning · ENET’Com, Sfax · Janvier–avril 2025
 
-### IEEE Region 8 Robot Championship · Malta · Nov 2024
+- Développement de nœuds ROS 2 en Python pour la communication et la prise de décision.
+- Intégration de Jetson Nano, ESP32, L298N, moteurs DC et caméra pour le contrôle et le suivi visuel.
 
-- Teleoperated robot design for competition missions
-- Second place in the STEM Award
+### 🔹 Compétition internationale de robotique · IEEE Region 8 Robot Championship, Malte · Novembre 2024
 
-### QR Code Detection and Acquisition Microservice · TELNET · Jul 2024
+- Conception d’un robot téléguidé pour l’exécution de missions.
+- Deuxième place dans la catégorie STEM Award.
 
-- QR code detection and decoding microservice with OpenCV and pyzbar on Raspberry Pi 4
-- HTTP/JSON exchange management and YAML configuration
-- Remote administration through SSH and MobaXterm
+## 🟢 Formation académique
 
-## Technical skills
+- **Master Professionnel Co-Construit M2 en Technologies de l’Information et de la Communication** — spécialité Ingénierie Automobile et Aéronautique, ENET’Com, Sfax · **En cours**
+- **Ingénieur en Génie des Systèmes Électroniques et Communication — Systèmes communicants**, ENET’Com, Sfax · **2023–2026**
+- **Cycle préparatoire (Physique-Chimie)**, Faculté des Sciences de Sfax (FSS) · **2021–2023**  
+  Réussite au concours national d’entrée aux écoles d’ingénieurs.
+- **Baccalauréat Mathématiques, mention Bien**, Lycée Pilote, Sfax · **2021**
 
-- **Programming:** Python, C++
-- **Robotics and middleware:** ROS 2, URDF/Xacro, RViz2, Gazebo Ignition, rosbag2
-- **SLAM and navigation:** Point-LIO, 3D SLAM, LiDAR–IMU sensor fusion, Extended Kalman Filter (EKF)
-- **AI and perception:** Machine learning, reinforcement learning (Q-learning), computer vision, OpenCV, MediaPipe, pyzbar, MLP
-- **Embedded systems and sensors:** NVIDIA Jetson Xavier NX and Nano, Raspberry Pi 4, ESP32, Arduino, Unitree 4D LiDAR L2, Kinect v1, L298N, DC motors, Hikvision camera
-- **Systems and integration:** ROS 2 services and actions, DCCBBA, Firebase, HTTP/JSON, YAML, SSH, MobaXterm
+## 🟡 Compétences
 
-## Education
+- **Programmation :** Python, C++, C
+- **Robotique :** ROS 2, URDF/Xacro, Gazebo, RViz, SLAM, Point-LIO, fusion de capteurs, filtre de Kalman étendu (EKF)
+- **Intelligence artificielle :** Machine Learning, apprentissage par renforcement (Q-Learning), vision par ordinateur
+- **Systèmes embarqués :** NVIDIA Jetson Xavier NX et Nano, Raspberry Pi, ESP32, Arduino
 
-- **Engineer in Electronic Systems and Communication Engineering**, ENET’Com, Sfax, Tunisia · 2023–2026<br>
-  Specialization: Connected Systems
-- **Preparatory Cycle for Engineering Studies**, Faculty of Sciences of Sfax (FSS), Tunisia · 2021–2023<br>
-  Success in the National Entrance Examination for Engineering Schools, Physics–Chemistry (PC) track
+## 🔴 Distinctions et responsabilités
 
-## Awards and responsibilities
+- **Publication :** article scientifique publié sur IEEE Xplore.
+- **Responsable de compétition de robotique :** comité d’organisation du congrès IEEE TRSYP 2.0.
 
-- Scientific publication on IEEE Xplore
-- Third National Prize in the Robotics Challenge · IEEE TSYP 13
-- Second National Prize in the Tunisia 2056 Challenge · IEEE TSYP 12
-- Second place in the STEM Award · IEEE Region 8 Robot Championship, Malta
-- Robotics Competition Manager · IEEE TRSYP 2.0 Organizing Committee
-- Media Lead · IEEE TSYP 12 Organizing Committee
+## 🔷 Langues
 
-## Languages
-
-French (B2) · English (B2) · German (beginner)
+- **Arabe :** langue maternelle
+- **Français :** TCF niveau C1
+- **Anglais :** niveau avancé
+- **Allemand :** niveau débutant
 
 ---
 
 <div align="center">
 
-**For professional enquiries and collaboration.**
+**Pour toute demande professionnelle ou collaboration.**
 
-[Get in touch](mailto:henimezni01@gmail.com)
+[Me contacter](mailto:henimezni01@gmail.com)
 
 </div>
+
+
+
+
+
+
+
