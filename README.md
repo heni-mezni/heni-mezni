@@ -24,7 +24,7 @@ Novel-Ti, Sfax / Février–juin 2026
 - Étude comparative de méthodes de SLAM 3D et sélection de Point-LIO.
 - Intégration du LiDAR 4D Unitree L2 et de Point-LIO sous ROS 2 sur NVIDIA Jetson Xavier NX.
 - Optimisation des paramètres de Point-LIO pour les conditions réelles d’utilisation.
-- [Dépôt du projet](https://github.com/heni-mezni/SLAM-Based-3D-indoor-mapping-system-using-Point-LIO-and-Unitree-4D-LiDAR-L2) · [Projet Point-LIO ROS 2](https://github.com/dfloreaa/point_lio_ros2)
+
 
 ### 🔹 Stage : Création d’un système intelligent de commande gestuelle d’un bras robotique 
 Centre de Recherche en Numérique de Sfax / Juin 2025
